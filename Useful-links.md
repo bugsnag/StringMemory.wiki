@@ -15,3 +15,13 @@ http://www.sealiesoftware.com/blog/archive/2013/09/24/objc_explain_Non-pointer_i
 
 #### ObjC NSNumbers returned as NSTaggedPointerString
 https://forums.couchbase.com/t/objc-nsnumbers-returned-as-nstaggedpointerstring/10707
+
+#### OBJC_DISABLE_TAGGED_POINTERS
+https://translate.google.com/translate?depth=1&rurl=translate.google.com&sl=zh-CN&sp=nmt4&tl=en&u=https://github.com/wangwayhome/TaggedPointer
+
+On iOS 12 `OBJC_DISABLE_TAGGED_POINTERS=YES` cause crash with message in console: `objc: tagged pointers are disabled`:
+```
+#5	0x0000000104b8c1fc in _objc_registerTaggedPointerClass ()
+#6	0x0000000107ad482d in _libxpc_initializer ()
+#7	0x00000001054b4a7d in libSystem_initializer ()
+```
