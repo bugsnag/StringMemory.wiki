@@ -6,5 +6,9 @@ https://blog.timac.org/2016/1124-testing-if-an-arbitrary-pointer-is-a-valid-obje
 #### Tagged Pointer Strings
 https://www.mikeash.com/pyblog/friday-qa-2015-07-31-tagged-pointer-strings.html
 
+#### Tagged pointer
+https://en.wikipedia.org/wiki/Tagged_pointer
+> A significant example of the use of tagged pointers is the Objective-C runtime on iOS 7 on ARM64, notably used on the iPhone 5S. In iOS 7, virtual addresses are 33 bits (byte-aligned), so word-aligned addresses only use 30 bits, leaving 3 bits for tags. Objective-C class pointers are word-aligned, and the tag fields are used for many purposes, such as storing a reference count and whether the object has a destructor.[2][3]
+
 #### Non-pointer isa 
 http://www.sealiesoftware.com/blog/archive/2013/09/24/objc_explain_Non-pointer_isa.html
