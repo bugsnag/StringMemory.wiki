@@ -12,3 +12,6 @@ https://en.wikipedia.org/wiki/Tagged_pointer
 
 #### Non-pointer isa 
 http://www.sealiesoftware.com/blog/archive/2013/09/24/objc_explain_Non-pointer_isa.html
+
+#### ObjC NSNumbers returned as NSTaggedPointerString
+https://forums.couchbase.com/t/objc-nsnumbers-returned-as-nstaggedpointerstring/10707
